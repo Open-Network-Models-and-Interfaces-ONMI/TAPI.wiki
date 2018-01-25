@@ -1,5 +1,5 @@
 # Prerequisites
-Although T-API SDK artificats and related software tools can be configured to run on windows platform, it is recommended to use an Linux platform.
+Although T-API SDK artifacts and related software tools can be configured to run on windows platform, it is recommended to use an Linux platform.
 
 # Hardware Requirements
 Hardware requirements are difficult to define, since they can depend by many factors. We would recommend the following for using TAPI
@@ -9,17 +9,17 @@ Hardware requirements are difficult to define, since they can depend by many fac
 * 1 NIC
  
 # Install Virtual Machine (if applicable)
-The Oracle VirtualBox (latest version) software and Ubuntu OS (16.04.3 LTS) can be downloaded for free from the following sites
+The _Oracle VirtualBox_ (latest version) software and _Ubuntu_ OS (16.04.3 LTS) can be downloaded for free from the following sites
 * https://www.virtualbox.org/wiki/Downloads
 * https://www.ubuntu.com/download/desktop
 
-* Update the Linux OS
+* Update the Ubuntu OS
 
 `sudo apt-get update`
 
 `sudo apt-get upgrade`
 
-# Install Oracle Java 8
+# Install _Oracle Java 8_
 `sudo apt-get install software-properties-common -y && \`
 
 `sudo add-apt-repository ppa:webupd8team/java -y && \`
