@@ -95,3 +95,7 @@ The TAPI team is in the process of migrating to the latest eclipse version (oyyg
 `-Dosgi.requiredJavaVersion=1.8`
 
 `-Xms256m`
+
+### _The following video by Nigel Davis (Ciena) provides a good introduction to using the Eclipse modeling environment._
+
+https://wiki.onap.org/display/DW/Modeling+tools
