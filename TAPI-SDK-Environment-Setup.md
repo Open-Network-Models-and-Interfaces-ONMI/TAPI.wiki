@@ -50,4 +50,48 @@ The TAPI team is in the process of migrating to the latest eclipse version (oyyg
   http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars2
 
 * Extract the downloaded archive to your home directory - you will find all the flies extracted to _eclipse_ folder
-* Make changes to the eclipse.ini in the eclipse folder so that it appears as follows
+* Make changes to the _eclipse.ini_ in the eclipse folder so that it appears as follows
+
+`-startup`
+
+`plugins/org.eclipse.equinox.launcher_1.3.100.v20150511-1540.jar`
+
+`--launcher.library`
+
+`plugins/org.eclipse.equinox.launcher.gtk.linux.x86_64_1.1.300.v20150602-1417`
+
+`-product`
+
+`org.eclipse.epp.package.modeling.product`
+
+`--launcher.defaultAction`
+
+`openFile`
+
+`--launcher.XXMaxPermSize`
+
+`256M`
+
+`-showsplash`
+
+`org.eclipse.platform`
+
+`--launcher.XXMaxPermSize`
+
+`256m`
+
+`--launcher.defaultAction`
+
+`openFile`
+
+`--launcher.GTK_version`
+
+`2`
+
+`--launcher.appendVmargs`
+
+`-vmargs`
+
+`-Dosgi.requiredJavaVersion=1.8`
+
+`-Xms256m`
