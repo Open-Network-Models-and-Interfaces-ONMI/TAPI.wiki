@@ -96,6 +96,6 @@ The TAPI team is in the process of migrating to the latest eclipse version (oyyg
 
 `-Xms256m`
 
-### _The following video by Nigel Davis (Ciena) provides a good introduction to using the Eclipse modeling environment._
+### _The following training video by Nigel Davis (Ciena) provides a good introduction to using the Eclipse-Papyrus modeling environment._
 
 https://wiki.onap.org/display/DW/Modeling+tools
