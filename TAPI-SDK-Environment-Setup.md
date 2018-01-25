@@ -13,6 +13,11 @@ The Oracle VirtualBox (latest version) software and Ubuntu OS (16.04.3 LTS) can 
 * ohttps://www.virtualbox.org/wiki/Downloads
 * https://www.ubuntu.com/download/desktop
 
+* Update the Linux OS
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
 # Install Oracle Java 8
 `sudo apt-get install software-properties-common -y && \`
 
@@ -35,3 +40,10 @@ The Oracle VirtualBox (latest version) software and Ubuntu OS (16.04.3 LTS) can 
 `sudo apt-get install oracle-java8-installer oracle-java8-set-default –y && \`
 
 `sudo echo “JAVA_HOME=’/usr/lib/jvm/java-8-oracle’” >> /etc/environment`
+
+# Install Eclipse Modeling Tools package
+The TAPI team is in the process of migrating to the latest eclipse version (oyygen), but the process is still not complete. Meanwhile it is recommended that the Eclipse Mars.2 version be used for TAPI since the Papyrus UML model files are rendered differently across different Eclipse versions
+
+* Download and install Eclipse Mars.2 Modeling Tools package from the following link
+
+http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars2
