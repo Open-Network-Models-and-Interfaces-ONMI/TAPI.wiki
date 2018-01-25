@@ -49,5 +49,5 @@ The TAPI team is in the process of migrating to the latest eclipse version (oyyg
 
   http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars2
 
-* Extract the downloaded archive to your home directory - you will find all the flies extracted to _eclipse _folder
+* Extract the downloaded archive to your home directory - you will find all the flies extracted to _eclipse_ folder
 * Make changes to the eclipse.ini in the eclipse folder so that it appears as follows
