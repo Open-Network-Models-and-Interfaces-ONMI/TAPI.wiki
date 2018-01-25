@@ -14,6 +14,7 @@ The Oracle VirtualBox (latest version) software and Ubuntu OS (16.04.3 LTS) can 
 * https://www.ubuntu.com/download/desktop
 
 * Update the Linux OS
+
 `sudo apt-get update`
 
 `sudo apt-get upgrade`
@@ -47,3 +48,6 @@ The TAPI team is in the process of migrating to the latest eclipse version (oyyg
 * Download and install Eclipse Mars.2 Modeling Tools package from the following link
 
 http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars2
+
+* Extract the downloaded archive to your home directory - you will find all the flies extracted to _eclipse _folder
+* Make changes to the eclipse.ini in the eclipse folder so that it appears as follows
