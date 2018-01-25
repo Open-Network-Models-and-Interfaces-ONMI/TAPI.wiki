@@ -19,7 +19,7 @@ The _Oracle VirtualBox_ (latest version) software and _Ubuntu_ OS (16.04.3 LTS) 
 
 `sudo apt-get upgrade`
 
-# Install _Oracle Java 8_
+# Install Oracle Java 8
 `sudo apt-get install software-properties-common -y && \`
 
 `sudo add-apt-repository ppa:webupd8team/java -y && \`
