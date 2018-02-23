@@ -1,1 +1,1 @@
-The ONF Transport API wiki is maintained [here] (https://wiki.opennetworking.org/display/OTCC/TAPI)
+The ONF Transport API wiki is maintained at (https://wiki.opennetworking.org/display/OTCC/TAPI)
