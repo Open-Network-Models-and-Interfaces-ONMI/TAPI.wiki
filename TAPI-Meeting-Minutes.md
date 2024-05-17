@@ -2,5 +2,5 @@
 
 | Date          | Notes         |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| [2023-11-14](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2023%E2%80%9011%E2%80%9014-TAPI-Meeting-Minutes)  |   |
+|   |   |
