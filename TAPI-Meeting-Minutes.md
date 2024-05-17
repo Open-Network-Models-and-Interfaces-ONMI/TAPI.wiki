@@ -1,6 +1,6 @@
 ### TAPI Meeting Minutes
 
-| First Header  | Second Header |
+| Date          | Notes         |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
