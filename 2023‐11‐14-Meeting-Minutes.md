@@ -46,7 +46,6 @@ Jonathan proposes to discuss the following items at next TAPI call:
 - Path comp --> Path as routing constraint, see OIF 2023.436
 
 -------------------------------------------------------------------------------------
--------------------------------------------------------------------------------------
 Discussion item 2
 RPC vs. Data API discussion
 30 mins
