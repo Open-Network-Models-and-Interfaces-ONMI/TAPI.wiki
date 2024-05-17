@@ -48,7 +48,7 @@ General update
         + https://github.com/ietf-ccamp-wg/draft-ietf-ccamp-optical-impairment-topology-yang
      - Reviewed all items and restructured by subjects
 
--------------------------------------------------------------------------------------
+
 -------------------------------------------------------------------------------------
 Discussion item 2
 UNI model evolution
