@@ -43,9 +43,3 @@ General update
      - On hold due to ONF disbanding
 
 -------------------------------------------------------------------------------------
-
-Agreed Items & Priority
-- https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Plan
-
-Available backups of old meetings
-- http://web.archive.org/web/*/https://wiki.opennetworking.org/display/OTCC/2022*
