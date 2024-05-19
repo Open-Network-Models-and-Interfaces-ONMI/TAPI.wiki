@@ -21,8 +21,11 @@ Next Call:
 
 -------------------------------------------------------------------------------------
 Discussion item 1
+
 How to recover our activities from the loss of ONF wiki
+
 Starting from the plan and contributions
+
 40 mins
 
 Andrea and Nigel explain what happened to ONF wiki.
@@ -47,7 +50,9 @@ Jonathan proposes to discuss the following items at next TAPI call:
 
 -------------------------------------------------------------------------------------
 Discussion item 2
+
 RPC vs. Data API discussion
+
 30 mins
 
 Andrea and Nigel recap the discussion with Orange.
