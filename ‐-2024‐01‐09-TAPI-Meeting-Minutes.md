@@ -61,25 +61,8 @@ General update
 -------------------------------------------------------------------------------------
 Discussion item 2
 
-Path computation: Path as routing constraint, reference OIF 2023.436
+[Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/577)
 
 40 mins
-
-Jonathan presents a slideset
-  - highlighted the difference between link and path constraints
-    + Path constraints apply to the end to end path
-  - Nigel considers "post analysis" scenario:
-    + Firstly the paths are calculated based on e.g. some shortest path criteria
-    + Secondly the calculated paths are validated against the (optical) constraints
-    + Agreed that the "on the fly" path computation could be very complex, although desirable.
-  - Nigel asks about the semantic of optical constraints
-    + Esther replies that IETF is well advanced on the topic.
-    + Post meeting note:
-      Andrea asked Sergio - below listed the most relevant references:
-      https://datatracker.ietf.org/doc/draft-ietf-teas-yang-path-computation/
-      https://datatracker.ietf.org/doc/draft-ietf-ccamp-wdm-tunnel-yang/
-      https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-path-computation-yang/
-      https://datatracker.ietf.org/doc/draft-ietf-teas-yang-te/
-
 
 -------------------------------------------------------------------------------------
