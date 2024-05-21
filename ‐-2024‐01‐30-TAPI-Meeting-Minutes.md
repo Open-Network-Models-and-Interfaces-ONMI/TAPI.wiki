@@ -52,29 +52,8 @@ General update
 -------------------------------------------------------------------------------------
 Discussion item 2
 
-Path computation: Path as routing constraint
+[Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/577)
 
 70 mins
-
-Andrea shows the Photonic Model diagrams regarding the provisioning of the Connectivity Service,
-  with the purpose to identify the more appropriate places where to add CCAMP optical path constraints.
-
-- Nigel: in TAPI, the Path is intended as a set of links composing a possible route in the network,
-         considering the topological reachability, while the computation of the route of the
-         Connectivity Service implies the service feasibility considering all the technology specific constraints,
-         hence driving and leveraging all the info available at server controller.
-
-- Esther essentially confirms that CCAMP Path computation is more similar to TAPI Connectivity Service computation,
-  with the difference that the CCAMP Path is not necessarily deployed in the network, but can be used for network planning use cases.
-
-- Andrea: we need to develop use cases to progress the TAPI Path Computation - considering CCAMP approach.
-
-- Andrea shows that the 2.5.0 photonic model is using the transceiver profile for both
-  + specification of transceiver capabilities / features
-  + provisioning of transceiver (at connectivity service provisioning time)
-  Agreed that this is not correct, hence Andrea will amend the model to decouple profiles and provisioning management.
-
-- This and some other found issues seem requiring a short term delivery of a 2.5.1 version.
-  
 
 -------------------------------------------------------------------------------------
