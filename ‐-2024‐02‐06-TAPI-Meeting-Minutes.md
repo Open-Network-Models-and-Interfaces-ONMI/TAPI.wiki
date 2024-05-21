@@ -74,7 +74,7 @@ Discussion item 3
 -------------------------------------------------------------------------------------
 Discussion item 4
 
-Continue the discussion on digital payload of photonic media](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/575)
+[Continue the discussion on digital payload of photonic media](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/575)
 
 30 mins
 
