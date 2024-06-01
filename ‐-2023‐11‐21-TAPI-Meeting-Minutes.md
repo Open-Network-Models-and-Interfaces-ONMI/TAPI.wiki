@@ -1,7 +1,7 @@
-Date
+**Date**
 - 21 Nov 2023
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Esther Le Rouzic (TIP OOPT/MUST)
 - Gabriele Galimberti
@@ -10,7 +10,7 @@ Attendees
 - Roshan Joyce
 - Ronald Zabaleta
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
   + blog for 2.5.0
   + further review of 2.6.0 plan
@@ -19,19 +19,19 @@ Tentative agenda:
 - Path computation: Path as routing constraint
 - Discuss UNI model evolution (Roshan email)
 
-Next Call:
+**Next Call:**
 - General update
 - Progress on complex digital payload of photonic media
 - Path computation --> Path as routing constraint
    + Path as routing constraint is already available - which improvements are necessary?
    + Jonathan indicated OIF 2023.436 for reference
 
-December 12 Call
+**December 12 Call**
 - Optical impairments in relationship with Equipment model
    + Jonathan indicated OIF 2023.422for reference
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -53,7 +53,7 @@ General update
 
 -------------------------------------------------------------------------------------
 
-Discussion item 2
+**Discussion item 2**
 
 [UNI model evolution](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/574)
 
