@@ -1,32 +1,32 @@
-Date
+**Date**
 - 28 Nov 2023
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Gabriele Galimberti
 - Brian Johnson
 - Nigel Davis
 - Roshan Joyce
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
 - Progress on digital payload of photonic media
 - Path computation: Path as routing constraint, reference OIF 2023.436
 
 
-Next Call, Dec. 5
+**Next Call, Dec. 5**
 - General update
 - Review 2.6.0 plan, agree priorities, assign owners
 - Continue the discussion on digital payload of photonic media
 - Path computation: Path as routing constraint, reference OIF 2023.436
 
-December 12 Call
+**December 12 Call**
 - Decision regardig blog publishing / testimonials availability
 - Optical impairments in relationship with Equipment model
    + Jonathan indicated OIF 2023.422 for reference
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -44,7 +44,7 @@ General update
 
 -------------------------------------------------------------------------------------
 
-Discussion item 2
+**Discussion item 2**
 
 [Progress on digital payload of photonic media](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/575)
 
