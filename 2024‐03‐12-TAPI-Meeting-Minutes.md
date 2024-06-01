@@ -56,30 +56,7 @@ General update
    + Andrea will contact Kam to start planning the publication of TAPI at ITU-T
      - Explore a possible MoU also with ITU-T and MEF
 
-2) 2.5.0 Review: plan for corrections and enhancements
-   + Andrea shows the used process for bugs/regressions, applicable to any TAPI delivery:
-     1) an issue is opened with the description of the issue
-	 2) a patch is drafted
-	    - the patches are defined in separate Yang modules, as augments constructs
-        - this allows to maintain unaltered the originally delivered Yang modules
-   + Issues and patches:
-     - https://github.com/OpenNetworkingFoundation/TAPI/issues/568
-	   https://github.com/OpenNetworkingFoundation/TAPI/blob/tapi-2_5_0-fixes/TAPI-FIXES/YANG-Patches-Draft/tapi-patch1-photonic-media.yang
-	 - https://github.com/OpenNetworkingFoundation/TAPI/issues/569
-       https://github.com/OpenNetworkingFoundation/TAPI/blob/tapi-2_5_0-fixes/TAPI-FIXES/YANG-Patches-Draft/tapi-patch1-notification.yang
-   + Nigel and Andrea resp. R&Ds approve the patches
-   + Esther has presented the TAPI 2.5.0 patches to TIP MUST
-     - Esther will inform TAPI team in case a dedicated meeting will be called
-
- 
- 3) Proposal to close all issues older than 2023
-    + Andrea shows the almost 100 open issues, almost all being pretty old
-	  - proposal is to close all issues older than 2023
-	  - agreed, but for the issues opened by Service Providers - for further review
-	  - the other issues will be closed adding a comment like:
-	    + "This issue has been closed due to the lack of activity for more than one year.
-		   Please reopen it if follow up is necessary."
-
+2) [Bugs, Patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/579)
 
 -------------------------------------------------------------------------------------
 **Discussion item 2**
