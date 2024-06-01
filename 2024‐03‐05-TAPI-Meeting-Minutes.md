@@ -69,7 +69,7 @@ General update
 -------------------------------------------------------------------------------------
 **Discussion item 2**
 
-Photonic Model: fix/update of the transceiver provisioning model
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 50 mins
 
