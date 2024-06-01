@@ -1,11 +1,11 @@
 **Date**
 - 6 Feb 2024
 
-Disclaimer:
-ONF is disbanding and merging into Linux Foundation
-Until is not fully clarified and agreed under which entity this project will land,
-no final decisions will be taken by the TAPI team for the TAPI next versions.
-TAPI team will at most agree recommendations, with final agreement postponed.
+_Disclaimer:_
+_ONF is disbanding and merging into Linux Foundation_
+_Until is not fully clarified and agreed under which entity this project will land,_
+_no final decisions will be taken by the TAPI team for the TAPI next versions._
+_TAPI team will at most agree recommendations, with final agreement postponed._
 
 **Attendees**
 - Andrea Mazzini
