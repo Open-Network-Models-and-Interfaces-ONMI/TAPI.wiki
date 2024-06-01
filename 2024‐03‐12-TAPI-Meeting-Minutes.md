@@ -1,4 +1,4 @@
-Date
+**Date**
 - 12 March 2024
 
 Disclaimer:
@@ -7,7 +7,7 @@ Until is not fully clarified and agreed under which entity this project will lan
 no final decisions will be taken by the TAPI team for the TAPI next versions.
 TAPI team will at most agree recommendations, with final agreement postponed.
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Esther Le Rouzic (TIP OOPT/MUST)
 - Nigel Davis
@@ -18,7 +18,7 @@ Attendees
 - Anders Lindgren
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -30,7 +30,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, March 19
+**Next Call, March 19**
 
 - Update on Linux Foundation
 - 2.5.0 Review: approve draft patches
@@ -41,7 +41,7 @@ Next Call, March 19
 - Review 2.6.0 plan, agree priorities, assign owners
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -82,35 +82,10 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
-Photonic Model: fix/update of the transceiver provisioning model
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 70 mins
-
-Discussed the https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairment-topology-yang
-  - Nigel asks clarification regarding the standard mode, where only G.698.2 is mentioned, while TAPI currently lists:
-	+ G.698.1 : Multichannel DWDM applications with single ...
-    + G.698.2 : Amplified multichannel dense wavelength ...
-    + G.695   : Optical interfaces for coarse wavelength division ...
-    + G.696.1 : Longitudinally compatible intra-domain DWDM ...
-    + G.959.1 : Optical transport network physical layer interfaces
-  - Gabriele replies that G.698.2 is the only one specifying application identifiers
-    + Three fundamental types of photonics: CWDM, DWDM, Flex Grid.
-	+ Gabriele will verify if the other ITU-T recommendations may be included as further references for standard modes
-  - Discussion for clarification of table 8-1 of G.698.2 11/2018
-  - Nigel asks why some parameters shall be specified in addition to the reference to a standard mode
-	+ a given standard mode should include all the necessary parameters
-	+ Esther explains that a vendor may test and publish a profile which is 
-	  - compliant to a standard one
-	  - while improving some aspects
-    + Andrea shows the differences in transceiver profiles between:
-      - https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairment-topology-yang/14/
-      - https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairment-topology-yang/15/
-    + Esther indicates that the tx/rx min/max power parameters are associated to the transceiver instance,
-	  i.e. these parameters are not / cannot be centralized in a profile
-	  - the "explicit profile" being in the "templates" subtree.
-  - Further investigation is necessary on draft-ietf-ccamp-optical-impairment-topology before to complete the mapping to TAPI
-  
 
 -------------------------------------------------------------------------------------
