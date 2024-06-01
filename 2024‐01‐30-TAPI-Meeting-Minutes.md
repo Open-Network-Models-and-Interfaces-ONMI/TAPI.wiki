@@ -1,7 +1,7 @@
-Date
+**Date**
 - 30 Jan 2024
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Nigel Davis
 - Jonathan Sadler
@@ -11,7 +11,7 @@ Attendees
 - Brian Johnson
 - Kam Lam
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
   + Update on Linux Foundation
 - Path computation: Path as routing constraint Use Cases
@@ -19,7 +19,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 - Review 2.6.0 plan, agree priorities, assign owners
 
-Next Call, Feb 6
+**Next Call, Feb 6**
 
 - Update on Linux Foundation
 - Path computation: Path as routing constraint Use Cases
@@ -28,7 +28,7 @@ Next Call, Feb 6
 - Model for Multi-technology Network Interface
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -50,7 +50,7 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 [Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/577)
 
