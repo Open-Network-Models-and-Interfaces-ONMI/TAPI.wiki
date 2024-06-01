@@ -1,4 +1,4 @@
-Date
+**Date**
 - 5 March 2024
 
 Disclaimer:
@@ -7,7 +7,7 @@ Until is not fully clarified and agreed under which entity this project will lan
 no final decisions will be taken by the TAPI team for the TAPI next versions.
 TAPI team will at most agree recommendations, with final agreement postponed.
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Esther Le Rouzic (TIP OOPT/MUST)
 - Nigel Davis
@@ -17,7 +17,7 @@ Attendees
 - Qilei Wang
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -27,7 +27,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, March 12
+**Next Call, March 12**
 
 - Update on Linux Foundation
 - 2.5.0 Review: corrections and enhancements
@@ -37,7 +37,7 @@ Next Call, March 12
 - Review 2.6.0 plan, agree priorities, assign owners
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -67,26 +67,10 @@ General update
   
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 Photonic Model: fix/update of the transceiver provisioning model
 
 50 mins
-
-Andrea shows the updated UML diagrams
-- Esther clarifies that the transceiver profile models both capabilities and configuration
-  + no need of further tuning at configuration time, the selected profile instance tells it all
-  + in other words, the profile instance constrains the provisioning
-- Nigel suggests that a more generic model should be the target, where each parameter can be expressed for 
-  + capability, intent/setting, state/threshold
-- Esther clarifies that minOsnrMargin and totalChannelOutputPower are PM metrics
-  + hence shall be removed from the Explicit Profile
-  + Also _powerManagementConfigPac to be removed
-
-- Esther provides the list of OpenConfig PM metrics:
-  https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Contributions/openconfig-pms.txt
-  + Andrea will review and map/add to TAPI
-    - Purpose is the correct mapping of PM metrics detected on OpenConfig side and then passed to TAPI i/f
-
 
 -------------------------------------------------------------------------------------
