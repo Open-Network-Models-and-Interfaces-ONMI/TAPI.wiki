@@ -91,15 +91,4 @@ General update
 
 40 mins
 
-Andrea recalls that so far the TAPI RIA has foreseen transponder to transponder connectivity config/state model optimized to G.709 OTN payload.
-- This could be a limitation, given the variety of existing solutions, e.g.
-  + OTN but not G.709
-  + Non OTN
-
-- Andrea shows the slide with the requirements for "transponder to transponder" Connectivity Service
-  + Text amended according to suggestions from the team
-
-- Discussion to be continued.
-
-
 -------------------------------------------------------------------------------------
