@@ -1,4 +1,4 @@
-Date
+**Date**
 - 27 Feb 2024
 
 Disclaimer:
@@ -7,7 +7,7 @@ Until is not fully clarified and agreed under which entity this project will lan
 no final decisions will be taken by the TAPI team for the TAPI next versions.
 TAPI team will at most agree recommendations, with final agreement postponed.
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Esther Le Rouzic (TIP OOPT/MUST)
 - Nigel Davis
@@ -21,7 +21,7 @@ Attendees
 - Ronald Zabaleta
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -34,7 +34,7 @@ Tentative agenda:
 - Review 2.6.0 plan, agree priorities, assign owners
 
 
-Next Call, March 5
+**Next Call, March 5**
 
 - Update on Linux Foundation
 - 2.5.0 Review: plan for corrections and enhancements
@@ -43,7 +43,7 @@ Next Call, March 5
 - Model for Multi-technology Network Interface
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -68,24 +68,11 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
-Review contribution
-
-  + https://github.com/OpenNetworkingFoundation/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Contributions/TAPI_2.5.0_Review_26_02_2024.pptx
-
+[Bugs, Patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/579)
+ 
 45 mins
-
-Andrea presents the slides
-  - the ongoing review of version 2.5.0 is highlighting bugs and need for rapid improvements
-  - so far two regressions have been found, more urgent to be solved
-    + through a TAPI 2.5.0 Release Note, recommending how to patch (e.g. name/value pairs etc.)
-    + Roshan asks to check if regressions affect also 2.4.0/1 versions (answer is yes).
-  - Other enhancements are presented
-    + some only affecting the RIA, with OTSiMCA Connectivity Service as top priority
-  - Nigel: the enhancements for not yet defined UCs could be left as proprietary ones
-  - Agreed to prepare for the next week a proposal for the plan of corrections/enhancements
-    + Anders will bring back the plan to MUST, for evaluation.
 
 -------------------------------------------------------------------------------------
 Discussion item 3
