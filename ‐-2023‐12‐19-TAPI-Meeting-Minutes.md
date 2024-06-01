@@ -1,21 +1,21 @@
-Date
+**Date**
 - 19 Dec 2023
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Gabriele Galimberti
 - Jonathan Sadler
 - Nigel Davis
 - Ronald Zabaleta
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
   + Move to LF
   + Decision regarding blog publishing / testimonials availability
 - Review 2.6.0 plan, agree priorities, assign owners
 - Continue the discussion on digital payload of photonic media
 
-Next Call, Jan 9
+**Next Call, Jan 9**
 
 After the first 30', conflict with webinar "ONF Projects Transforming to Full Community-Led Governance"
 Agreed to start TAPI one hour call earlier.
@@ -24,8 +24,10 @@ Agreed to start TAPI one hour call earlier.
 - Optical impairments in relationship with Equipment model, reference OIF 2023.422
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
+
 General update
+
 20 mins
 
 1) 2.5.0 OAS issues
