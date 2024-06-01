@@ -1,7 +1,7 @@
-Date
+**Date**
 - 23 Jan 2024
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Jonathan Sadler (OIF Networking Interop WG)
 - Esther Le Rouzic (TIP OOPT/MUST)
@@ -10,7 +10,7 @@ Attendees
 - Brian Johnson
 - Kam Lam
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
   + Move to LF
   + Error in Photonic Media Model
@@ -19,7 +19,7 @@ Tentative agenda:
 - Optical impairments in relationship with Equipment model, reference OIF 2023.422
 - Continue the discussion on digital payload of photonic media
 
-Next Call, Jan 30
+**Next Call, Jan 30**
 
 - Update on Linux Foundation
 - Path computation: Path as routing constraint Use Cases
@@ -27,7 +27,7 @@ Next Call, Jan 30
 
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -43,7 +43,7 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 [Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/577)
 
