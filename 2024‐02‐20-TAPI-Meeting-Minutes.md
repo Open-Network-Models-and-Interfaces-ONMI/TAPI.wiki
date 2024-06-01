@@ -1,4 +1,4 @@
-Date
+**Date**
 - 20 Feb 2024
 
 Disclaimer:
@@ -7,7 +7,7 @@ Until is not fully clarified and agreed under which entity this project will lan
 no final decisions will be taken by the TAPI team for the TAPI next versions.
 TAPI team will at most agree recommendations, with final agreement postponed.
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Esther Le Rouzic (TIP OOPT/MUST)
 - Nigel Davis
@@ -18,7 +18,7 @@ Attendees
 - Gabriele Galimberti
 
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
   + Update on Linux Foundation
     - MOU with TIP
@@ -31,7 +31,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 - Review 2.6.0 plan, agree priorities, assign owners
 
-Next Call, Feb 27
+**Next Call, Feb 27**
 
 - Update on Linux Foundation
 - Photonic Model: continue the fixing of the transceiver provisioning model
@@ -39,7 +39,7 @@ Next Call, Feb 27
 - Model for Multi-technology Network Interface
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -78,30 +78,14 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
-Photonic Model: fix the transceiver provisioning model
+[Transceiver Model ](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 20 mins
 
-Andrea shows the IETF drafts he is parsing to update TAPI
-- Gabriele and Esther clarify that
-  + The reference for transceiver capability and state models is
-    - https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairment-topology-yang/
-  + The reference for transceiver configuration model is
-    - https://datatracker.ietf.org/doc/draft-ietf-ccamp-dwdm-if-param-yang/10/
-      + specifically the structure "provisioning-opt-if-och-mode-params"
-  + The common library of data types is
-    - https://datatracker.ietf.org/doc/draft-ietf-ccamp-rfc9093-bis/
-  + With a warning that "optical-impairment-topology-yang" is more advanced wrt "wdm-if-param-yang"
-    regarding overlapping definitions
-
-- Andrea will review the indicated IETF drafts, for inclusion in TAPI
-  + and provide feedback to Gabriele as necessary
-
-
 -------------------------------------------------------------------------------------
-Discussion item 3
+**Discussion item 3**
 
 Continue the discussion on digital payload of photonic media
 
