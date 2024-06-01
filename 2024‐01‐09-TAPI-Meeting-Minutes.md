@@ -1,7 +1,7 @@
-Date
+**Date**
 - 9 Jan 2024
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Jonathan Sadler
 - Roshan Joyce
@@ -10,7 +10,7 @@ Attendees
 - Esther Le Rouzic
 - Kam Lam
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
   + Delivery of corrected OAS modules
     - Bartosz Michalik made available a 2.1.0 version of the tool
@@ -21,7 +21,7 @@ Tentative agenda:
 - Optical impairments in relationship with Equipment model, reference OIF 2023.422
 - Continue the discussion on digital payload of photonic media
 
-Next Call, Jan 16
+**Next Call, Jan 16**
 
 - Update on Linux Foundation
 - Optical impairments in relationship with Equipment model, reference OIF 2023.422
@@ -29,7 +29,7 @@ Next Call, Jan 16
 
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -59,7 +59,7 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 [Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/577)
 
