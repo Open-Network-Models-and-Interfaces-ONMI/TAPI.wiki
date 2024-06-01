@@ -75,25 +75,10 @@ General update
 45 mins
 
 -------------------------------------------------------------------------------------
-Discussion item 3
+**Discussion item 3**
 
-Photonic Model: fix/update of the transceiver provisioning model
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 45 mins
-
-Andrea shows the updated UML diagrams
-- Andrea asks for a clarification regarding the comment of in-band-osnr "measured at reference point Ss"
-  + Esther and Gabriele indicate that
-    - "measured at reference point Ss" is to be intended as
-    - "measured at transmission point", reference being G.698.2
-    - It is the quality of the transceiver regarding the inserted noise, in trasmission
-- Andrea asks for clarification regarding OSNR and Penalty unit of measurements
-  + Esther confirms that, as defined by the IETF draft
-    - the OSNR is "measured over 0.1 nm resolution bandwidth"
-    - the Penalty is measured in pure dB, as it is a ratio applied to the OSNR
-- Ronald suggests to consider the provisioning of the frequency offset, or drift
-  + indicated the reference: IA OIF-C-CMIS-01.1 Table 7
-  + for further discussion
-
 
 -------------------------------------------------------------------------------------
