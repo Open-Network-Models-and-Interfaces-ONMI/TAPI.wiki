@@ -1,4 +1,4 @@
-Date
+**Date**
 - 6 Feb 2024
 
 Disclaimer:
@@ -7,7 +7,7 @@ Until is not fully clarified and agreed under which entity this project will lan
 no final decisions will be taken by the TAPI team for the TAPI next versions.
 TAPI team will at most agree recommendations, with final agreement postponed.
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Nigel Davis
 - Jonathan Sadler
@@ -19,7 +19,7 @@ Attendees
 - Anders Lindgren
 - Gabriele Galimberti
 
-Tentative agenda:
+**Tentative agenda:**
 - General update
   + Update on Linux Foundation
 - Path computation: Path as routing constraint Use Cases
@@ -28,7 +28,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 - Review 2.6.0 plan, agree priorities, assign owners
 
-Next Call, Feb 20
+**Next Call, Feb 20**
 
 - Update on Linux Foundation
 - Photonic Model: fix the transceiver provisioning model
@@ -37,7 +37,7 @@ Next Call, Feb 20
 - Model for Multi-technology Network Interface
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -58,21 +58,21 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 [Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/577)
 
 40 mins
 
 -------------------------------------------------------------------------------------
-Discussion item 3
+**Discussion item 3**
 
 [Photonic Model: fix the transceiver provisioning model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 30 mins
 
 -------------------------------------------------------------------------------------
-Discussion item 4
+**Discussion item 4**
 
 [Continue the discussion on digital payload of photonic media](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/575)
 
