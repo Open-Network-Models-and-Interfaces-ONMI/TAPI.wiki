@@ -1,7 +1,7 @@
-Date
+**Date**
 - 14 Nov 2023
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Esther Le Rouzic (TIP OOPT/MUST)
 - Gabriele Galimberti
@@ -9,18 +9,18 @@ Attendees
 - Nigel Davis
 - Kam Lam
 
-Tentative agenda:
+**Tentative agenda:**
 - How to recover our activities from the loss of ONF wiki
   + Starting from the plan and contributions
 - RPC vs. Data API discussion
 
-Next Call:
+**Next Call:**
 - General update
 - Opt impairments --> Eqp model
 - Path comp --> Path as routing constraint
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 How to recover our activities from the loss of ONF wiki
 
@@ -49,7 +49,7 @@ Jonathan proposes to discuss the following items at next TAPI call:
 - Path comp --> Path as routing constraint, see OIF 2023.436
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 [RPC vs. Data API discussion](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/571)
 
