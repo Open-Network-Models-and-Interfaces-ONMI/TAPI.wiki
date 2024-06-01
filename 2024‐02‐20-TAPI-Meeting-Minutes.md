@@ -87,7 +87,7 @@ General update
 -------------------------------------------------------------------------------------
 **Discussion item 3**
 
-Continue the discussion on digital payload of photonic media
+(Digital payload of photonic media - Model enhancements and generalizations)[https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/575]
 
 40 mins
 
