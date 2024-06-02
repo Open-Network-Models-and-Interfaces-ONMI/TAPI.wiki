@@ -1,13 +1,13 @@
-Date
+**Date**
 - 9 April 2024
 
-Disclaimer:
-ONF is disbanding and merging into Linux Foundation.
-Until is not fully clarified and agreed under which entity this project will land,
-no final decisions will be taken by the TAPI team for the TAPI next versions.
-TAPI team will at most agree recommendations, with final agreement postponed.
+_Disclaimer:_
+_ONF is disbanding and merging into Linux Foundation._
+_Until is not fully clarified and agreed under which entity this project will land,_
+_no final decisions will be taken by the TAPI team for the TAPI next versions._
+_TAPI team will at most agree recommendations, with final agreement postponed._
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Gabriele Galimberti
 - Nigel Davis
@@ -15,7 +15,7 @@ Attendees
 - Dominique Verchere
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -32,7 +32,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, April 16
+**Next Call, April 16**
 
 - General update
   + Update on Linux Foundation
@@ -49,7 +49,7 @@ Next Call, April 16
 - Review 2.6.0 plan, agree priorities, assign owners
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -76,9 +76,11 @@ General update
  
  
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
+
 - UC 11a: Modification of service path and UML/YANG comments
   + Clarification of connection inclusion/exclusion constraints
+
 20 mins
 
 Andrea briefly shows the text of UC11a, proposing to add "connection inclusion/exclusion" to the UC
@@ -93,9 +95,11 @@ Discussion to be continued.
 
 
 -------------------------------------------------------------------------------------
-Discussion item 3
+**Discussion item 3**
+
 - UC 11b: Modification of service nominal route to secondary (protection) route for maintenance operations
   + Unidirectional switching of bidirectional service/connection
+
 10 mins
 
 Andrea briefly shows some slides regarding the possible deprecation of "CSEPHasForwardingPeerCSEP" relationship between CSEPs
