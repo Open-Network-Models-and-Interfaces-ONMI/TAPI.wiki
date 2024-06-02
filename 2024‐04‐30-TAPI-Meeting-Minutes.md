@@ -1,13 +1,13 @@
-Date
+**Date**
 - 30 April 2024
 
-Disclaimer:
-ONF is disbanding and merging into Linux Foundation.
-Until is not fully clarified and agreed under which entity this project will land,
-no final decisions will be taken by the TAPI team for the TAPI next versions.
-TAPI team will at most agree recommendations, with final agreement postponed.
+_Disclaimer:_
+_ONF is disbanding and merging into Linux Foundation._
+_Until is not fully clarified and agreed under which entity this project will land,_
+_no final decisions will be taken by the TAPI team for the TAPI next versions._
+_TAPI team will at most agree recommendations, with final agreement postponed._
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Nigel Davis
 - Jonathan Sadler
@@ -15,7 +15,7 @@ Attendees
 - Ronald Zabaleta
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -32,7 +32,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, May 7
+**Next Call, May 7**
 
 - General update
   + Update on Linux Foundation
@@ -51,7 +51,7 @@ Next Call, May 7
 
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -65,20 +65,11 @@ General update
 
  
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
-- Review 2.6.0 plan, agree priorities, assign owners
+[2.6.0 plan](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/573)
 
 50 mins
-
-Andrea edits the https://github.com/OpenNetworkingFoundation/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Plan/planForV2_6.txt
-
-Agreed and assigned priorities and owners
-- Lifecycle state, Roshan highlights that it is a read-only attribute, hence how to provision it?
-  + Nigel, we need to split it into:
-    - Lifecycle intent
-	- Lifecycle state
-- Problem / Incident reporting, Nigel we may need another month for IETF to consolidate
 
 
 -------------------------------------------------------------------------------------
