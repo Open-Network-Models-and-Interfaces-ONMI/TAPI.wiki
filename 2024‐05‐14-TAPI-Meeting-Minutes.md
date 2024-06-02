@@ -1,13 +1,13 @@
-Date
+**Date**
 - 14 May 2024
 
-Disclaimer:
-ONF is disbanding and merging into Linux Foundation.
-Until is not fully clarified and agreed under which entity this project will land,
-no final decisions will be taken by the TAPI team for the TAPI next versions.
-TAPI team will at most agree recommendations, with final agreement postponed.
+_Disclaimer:_
+_ONF is disbanding and merging into Linux Foundation._
+_Until is not fully clarified and agreed under which entity this project will land,_
+_no final decisions will be taken by the TAPI team for the TAPI next versions._
+_TAPI team will at most agree recommendations, with final agreement postponed._
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Nigel Davis
 - Kam Lam
@@ -20,7 +20,7 @@ Attendees
 - Esther Le Rouzic (TIP OOPT/MUST)
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -41,7 +41,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, May 21
+**Next Call, May 21**
 
 - General update
   + Update on Linux Foundation
@@ -58,7 +58,7 @@ Next Call, May 21
 
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -79,7 +79,7 @@ General update
 
 
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 - Node - Device linkage
 
@@ -98,7 +98,7 @@ Nigel presents a slide with a proposal to simplify the relationship between Node
 
 
 -------------------------------------------------------------------------------------
-Discussion item 3
+**Discussion item 3**
 
 - Navigation IETF <--> TAPI
 
@@ -121,7 +121,7 @@ Andrea asks about possible overlapping between modeling entities representing sa
   
 
 -------------------------------------------------------------------------------------
-Discussion item 4
+**Discussion item 4**
 
 - Spotlight/snapshot stream to "get current data" e.g. on periodical time on selected monitors
 
@@ -138,7 +138,7 @@ Nigel presents a slide set with the description of the feature / use case
 
 
 -------------------------------------------------------------------------------------
-Discussion item 5
+**Discussion item 5**
 
 - UC 11a: Modification of service path and UML/YANG comments
 
