@@ -1,13 +1,13 @@
-Date
+**Date**
 - 2 April 2024
 
-Disclaimer:
-ONF is disbanding and merging into Linux Foundation.
-Until is not fully clarified and agreed under which entity this project will land,
-no final decisions will be taken by the TAPI team for the TAPI next versions.
-TAPI team will at most agree recommendations, with final agreement postponed.
+_Disclaimer:_
+_ONF is disbanding and merging into Linux Foundation._
+_Until is not fully clarified and agreed under which entity this project will land,_
+_no final decisions will be taken by the TAPI team for the TAPI next versions._
+_TAPI team will at most agree recommendations, with final agreement postponed._
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Gabriele Galimberti
 - Jonathan Sadler
@@ -16,7 +16,7 @@ Attendees
 - Anders Lindgren
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -29,7 +29,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, April 9
+**Next Call, April 9**
 
 - General update
   + Update on Linux Foundation
@@ -43,7 +43,7 @@ Next Call, April 9
 - Review 2.6.0 plan, agree priorities, assign owners
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -65,37 +65,14 @@ General update
      - Lyndon may anyway continue to collaborate
 
 
-2) 2.5.1 Review and final approval
-   + Andrea shows the draft 2.5.1 release based on
-	 - https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-2_5_0-fixes
-   + Proposal is agreed - Andrea will deliver 2.5.1
-   + Esther confirms the general agreement in TIP MUST regarding TAPI 2.5.1 for patches
+2) [2.5.0 Review: approve draft patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/579)
 
  
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
-Photonic Model: fix/update of the transceiver provisioning model
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 30 mins
-
-Andrea shows slides regarding the model of transceiver
-- capabilities
-- provisioning (intent)
-- configuration (result of the intent)
-
-Esther and Gabriele provide some clarifications:
-- the instance related data structure is useful when the capabilities are context sensitive
-  + e.g. the capabilitity of a pluggable (identified by a part number) may change depending on where it is installed
-- the capability description granularity is on single transceiver, which in CCAMP is defined as a topological item
-  + while in TAPI the logical model item representing the transceiver function is the OTSiMC CEP
-    - which does not exist until involved in a Connection
-- Andrea will adapt the model proposal according to the above clarifications.
-
-Jonathan: the draft-ietf-ccamp-optical-impairment-topology-yang-15 is assuming a GOSNR (Generalized OSNR) approach, which is only valid to uncompensated coherent networks.
--  It does not allow for OOK interferers such as 10G or non-coherent 40G.
--  To accommodate those signals, the network needs to provide XPM/SPM/4WM parameters to compute the cross-talk.
--  Lets continue the discussion on next week’s call.
-  
 
 -------------------------------------------------------------------------------------
