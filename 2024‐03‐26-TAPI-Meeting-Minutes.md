@@ -1,13 +1,13 @@
-Date
+**Date**
 - 26 March 2024
 
-Disclaimer:
-ONF is disbanding and merging into Linux Foundation.
-Until is not fully clarified and agreed under which entity this project will land,
-no final decisions will be taken by the TAPI team for the TAPI next versions.
-TAPI team will at most agree recommendations, with final agreement postponed.
+_Disclaimer:_
+_ONF is disbanding and merging into Linux Foundation._
+_Until is not fully clarified and agreed under which entity this project will land,_
+_no final decisions will be taken by the TAPI team for the TAPI next versions._
+_TAPI team will at most agree recommendations, with final agreement postponed._
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Gabriele Galimberti
 - Esther Le Rouzic (TIP OOPT/MUST)
@@ -19,7 +19,7 @@ Attendees
 - Dominique Verchere
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -32,7 +32,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, April 2
+**Next Call, April 2**
 
 - General update
   + Update on Linux Foundation
@@ -46,7 +46,7 @@ Next Call, April 2
 - Review 2.6.0 plan, agree priorities, assign owners
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -69,20 +69,9 @@ General update
    + Esther, is there any LF recommendation / best practice?
      - Nigel, more likely to find recommendations in some specific project
 
-3) 2.5.0 Review: plan for corrections and enhancements
-   + Esther confirms the perplexities regarding the currently proposed management of patches for TAPI version 2.5.0
-   + Anders indicates that also Telia is preferring a 2.5.1 version
-   + Arturo thinks it is more clear a 2.5.1 version
-     - Andrea will create the new delivery, based on
-	   + https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-2_5_0-fixes
-	   + where the defined patches are considered as agreed
-   + Nigel, TIP then shall refer to "latest 2.5.x version", rather than to 2.5.0
+3) [2.5.0 Review: approve draft patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/579)
 
-4) Brief review of open/closed issues
-   + Andrea shows the few remaining open issues
-     https://github.com/OpenNetworkingFoundation/TAPI/issues
-   + All the other issues have been closed, as agreed last week
-	 - Note that the closed issues are still available
+4) [Proposal to close all issues older than 2023](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/579)
 
 5) IETF 119 (https://www.ietf.org/how/meetings/119/)
    + Nigel provides a summary of the discussions which may concern TAPI
@@ -117,29 +106,17 @@ General update
 	 
  
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
-Photonic Model: fix/update of the transceiver provisioning model
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 10 mins
 
-Andrea asks if there are news/progresses in https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairment-topology-yang/
-  - No news, hence agreed that Andrea will adapt TAPI transceiver model according to currently available definitions
-
-
 -------------------------------------------------------------------------------------
-Discussion item 3
+**Discussion item 3**
 
-Continue the discussion on digital payload of photonic media
+[Progress on digital payload of photonic media](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/575)
 
 40 mins
-
-Andrea shows some new figures regarding the transponder to transponder connectivity
-  - General agreement on the approach
-  - The management of inverse multiplexing can be attached to the
-    + OTU/ODU or OTSiMCA CEP instance, unique client of the NEP which represents the digital payload supported by one or more optical carriers
-  - Use dash-dot line for alternative choices in the functional stack
-  - Agreed that descriptions - of even multiple cases - anyway reduce the variety of implementations
-
 
 -------------------------------------------------------------------------------------
