@@ -1,13 +1,13 @@
-Date
+**Date**
 - 23 April 2024
 
-Disclaimer:
-ONF is disbanding and merging into Linux Foundation.
-Until is not fully clarified and agreed under which entity this project will land,
-no final decisions will be taken by the TAPI team for the TAPI next versions.
-TAPI team will at most agree recommendations, with final agreement postponed.
+_Disclaimer:_
+_ONF is disbanding and merging into Linux Foundation._
+_Until is not fully clarified and agreed under which entity this project will land,_
+_no final decisions will be taken by the TAPI team for the TAPI next versions._
+_TAPI team will at most agree recommendations, with final agreement postponed._
 
-Attendees
+**Attendees**
 - Andrea Mazzini
 - Gabriele Galimberti
 - Nigel Davis
@@ -17,7 +17,7 @@ Attendees
 - Ronald Zabaleta
 
 
-Tentative agenda:
+**Tentative agenda:**
 
 - General update
   + Update on Linux Foundation
@@ -33,7 +33,7 @@ Tentative agenda:
 - Model for Multi-technology Network Interface
 
 
-Next Call, April 30
+**Next Call, April 30**
 
 - General update
   + Update on Linux Foundation
@@ -51,7 +51,7 @@ Next Call, April 30
 
 
 -------------------------------------------------------------------------------------
-Discussion item 1
+**Discussion item 1**
 
 General update
 
@@ -92,9 +92,7 @@ General update
 -------------------------------------------------------------------------------------
 Discussion item 2
 
-- UC 11a: Modification of service path and UML/YANG comments
-
-  + Clarification of connection inclusion/exclusion constraints
+[Use Case 11a: Modification of service path - Connection inclusion/exclusion constraints](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/580)
 
 40 mins
 
