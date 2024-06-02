@@ -90,33 +90,11 @@ General update
  
  
 -------------------------------------------------------------------------------------
-Discussion item 2
+**Discussion item 2**
 
 [Use Case 11a: Modification of service path - Connection inclusion/exclusion constraints](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/580)
 
 40 mins
-
-Andrea briefly shows the text of UC11a, proposing to add "connection inclusion/exclusion" to the UC
-- to drive the rerouting of an existing Connectivity Service
-
-In addition, the current comments in the UML/YANG could be extended, to allow both the:
-- inclusion/exclusion of server layer Connections for routing constraints
-  + both at creation time and update time
-- inclusion/exclusion of orphan Connections at the same layer
-  + only at creation time
-
-Server layer Connection:
-- agreed that only suitable connections can be used for inclusion constraint
-  + feasible means ready for usage by client layer, e.g. terminated connection which provides the client link
-  + not feasible means more corner cases where e.g. termination and adaptation is not yet available, single cross connection, etc.
-- exclusion constraint can consider a wider set of Connection types
-  
-Same layer orphan Connection:
-- it should be possible to reconcile an existing Connection to a creating Connectivity Service
-  + to enable further editing through TAPI i/f
-- if the existing Connection does not span the entire intended route of the creating Connectivity Service
-  + then we may end up with a further partitioning level
-  + Discussion to be continued
 
 
 -------------------------------------------------------------------------------------
