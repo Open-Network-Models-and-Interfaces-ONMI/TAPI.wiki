@@ -45,10 +45,7 @@ General update
         + Andrea will do
      - Regarding the Testimonial Quotes, Esther will check whether to provide an updated statement
 
-3) Further review of 2.6.0 plan
-     - 3R: Esther indicates that IETF is developing the subject, reference is:
-        + https://github.com/ietf-ccamp-wg/draft-ietf-ccamp-optical-impairment-topology-yang
-     - Reviewed all items and restructured by subjects
+3) [2.6.0 plan](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/573)
 
 
 -------------------------------------------------------------------------------------
