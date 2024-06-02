@@ -1,6 +1,6 @@
 
 
-| Date          | Notes         |
+| Meeting Minutes| Notes         |
 | ------------- | ------------- |
 | [2023‐11‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/%E2%80%90-2023%E2%80%9011%E2%80%9014-TAPI-Meeting-Minutes)  |   |
 | [2023‐11‐21 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/%E2%80%90-2023%E2%80%9011%E2%80%9021-TAPI-Meeting-Minutes)  |   |
