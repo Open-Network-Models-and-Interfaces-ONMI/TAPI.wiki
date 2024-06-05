@@ -61,6 +61,7 @@ General update
   + Andrea shows the progresses regarding
     - TAPI wiki (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki), which includes the links to all TAPI meeting minutes
     - TAPI discussions (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions)
+      + Going forward, we will elaborate a lifecycle state of the discussions
     - ONMI home page (https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home)
       + Andrea will add the link to
         - TR-548
