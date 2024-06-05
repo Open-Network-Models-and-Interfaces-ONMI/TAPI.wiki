@@ -86,14 +86,14 @@ General update
 -------------------------------------------------------------------------------------
 **Discussion item 3**
 
-[Definition of patterns for a description of model navigation - functional to consistency and compliance tests](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/585)
+[Node - Device linkage](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/583)
 
 20 mins
 
 -------------------------------------------------------------------------------------
 **Discussion item 4**
 
-[Use Case 11a: Modification of service path - Connection inclusion/exclusion constraints](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/580)
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/578)
 
 30 mins
 
