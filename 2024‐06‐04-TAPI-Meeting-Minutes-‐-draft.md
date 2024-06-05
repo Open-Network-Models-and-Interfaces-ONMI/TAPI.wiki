@@ -86,7 +86,7 @@ General update
 -------------------------------------------------------------------------------------
 **Discussion item 3**
 
-[Node - Device linkage](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/583)
+[Navigation IETF <--> TAPI](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/584)
 
 20 mins
 
