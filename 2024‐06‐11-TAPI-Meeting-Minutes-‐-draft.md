@@ -60,6 +60,8 @@ General update
 
 20 mins
 
+https://til.simonwillison.net/github/migrate-github-wiki
+
 1) New TAPI wiki pages
   + Andrea shows the progresses regarding
     - TAPI wiki (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki), which includes the links to all TAPI meeting minutes
