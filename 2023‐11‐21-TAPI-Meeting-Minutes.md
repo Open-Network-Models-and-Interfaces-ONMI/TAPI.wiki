@@ -52,7 +52,7 @@ General update
 
 **Discussion item 2**
 
-[UNI model evolution](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-UNI-Model-Evolution-%E2%80%90-Multi-technolgy-UNI)
+[UNI model evolution](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-UNI-Model-Evolution-%E2%80%90-Multi-technology-UNI)
 
 60 mins
 
