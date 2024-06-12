@@ -95,6 +95,7 @@ Nigel proposes to use recent RIA versions as reference for missing/underspecifie
 - For example, the _mandatory_ statement regarding equipment temperature
   + which can be fulfilled only if the detector is available, hence it is not _mandatory_ but _conditional_
 - Agreed to create a new RIA ancillary document where to track these findings and related agreed solution
+  + E.g. "old statement" is replaced by "new statement" according to RIA version x.y
   + Nigel will provide a first draft
 
 -------------------------------------------------------------------------------------
