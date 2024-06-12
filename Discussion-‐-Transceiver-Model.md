@@ -161,4 +161,10 @@ Esther explains that in both IETF CCAMP and OpenConfig the transceiver function 
 Andrea shows the slides updated according to the discussion of last week:
 
 
+![Capabilities fully contained in the NEP instance](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2024.AM.002_TAPI_RIASlides1.jpg)
+
+
+![Capabilities partly contained in the NEP instance](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2024.AM.002_TAPI_RIASlides2.jpg)
+
+![Capabilities not contained in the NEP instance](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2024.AM.002_TAPI_RIASlides3.jpg)
 
