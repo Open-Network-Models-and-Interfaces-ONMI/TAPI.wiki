@@ -37,7 +37,7 @@ _TAPI team will at most agree recommendations, with final agreement postponed._
 
 **Next Call, June 18**
 
-_Andrea not available, Nigel to lead or postpone to June 25_
+**_Andrea not available, Nigel to lead or postpone to June 25_**
 
 - General update
   + Update on Linux Foundation
@@ -65,22 +65,22 @@ General update
 
 1) Move to LF
    + This is the first TAPI call with the new [LF zoom](https://zoom-lfx.platform.linuxfoundation.org/meeting/93452173395?password=985233ee-c9c6-4bd1-bb54-5b2a5acd622c)
-   + No news with respect to last week
+   + No other news with respect to last week
 
 2) New TAPI wiki pages
   + Andrea shows two new TAPI repositories:
     - [TAPI-Documentation](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation)
-      + to safely store all the TAPI documentation (RIAs, etc.), to leave in the [TAPI](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI) only the code (UML, YANG, OAS modules)
-      + Note that a TAPI-documentation release has been created per each relevant TAPI SDK release:
+      + to safely store all the TAPI documentation (RIAs, etc.), leaving in the [TAPI](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI) only the code (UML, YANG, OAS modules)
+      + Note that a TAPI-documentation _release _has been created per each relevant TAPI SDK release:
         - [TAPI-documentation Release 2.1.3](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.1.3)
         - [TAPI-documentation Release 2.4.0](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.4.0)
         - [TAPI-documentation Release 2.4.1](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.4.1)
         - [TAPI-documentation Release 2.5.0](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.5.0)
     - [TAPI-Activities](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities)
       + to safely store all the TAPI documentation not candidate for a TAPI delivery:
-        - Contributions for discussions, plans, backup of TAPI wiki
+        - Contributions for discussions, plans, backup of _TAPI wiki_
   + Regarding meeting minutes and dicussions, Andrea has centralized both in the [TAPI wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki)
-    - Because the Github wiki is easily clonable, while Github discussions not
+    - Because the Github _wiki_ is easily clonable, while Github _discussions_ seems not
   - Roshan suggests [this link](https://til.simonwillison.net/github/migrate-github-wiki) for the migration of [TAPI wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki) to [TAPI-Activities wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki)
 
 -------------------------------------------------------------------------------------
@@ -92,10 +92,10 @@ Leverage the conditionality statements of RIA-TAPI 2.4/2.5 for RIA-TAPI 2.1.3
 20 mins
 
 Nigel proposes to use recent RIA versions as reference for missing/underspecified/unclear/erroneous statements of older RIA versions (mainly RIA 1.1 of TAPI 2.1.3)
-- For example, the _mandatory _statement regarding equipment temperature
-  + which can be fulfilled only if the detector is available, hence it is not _mandatory _but _conditional _
+- For example, the _mandatory_ statement regarding equipment temperature
+  + which can be fulfilled only if the detector is available, hence it is not _mandatory_ but _conditional_
 - Agreed to create a new RIA ancillary document where to track these findings and related agreed solution
-- Nigel will provide a first draft
+  + Nigel will provide a first draft
 
 -------------------------------------------------------------------------------------
 **Discussion item 3**
