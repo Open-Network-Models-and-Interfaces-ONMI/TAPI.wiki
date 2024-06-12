@@ -10,8 +10,10 @@ _TAPI team will at most agree recommendations, with final agreement postponed._
 **Attendees**
 - Andrea Mazzini
 - Nigel Davis
-- Jonathan Sadler
-- Esther Le Rouzic (TIP OOPT/MUST)
+- Pedro Amaral
+- Brian Johnson
+- Roshan Joyce
+- Kam Lam
 
 
 **Tentative agenda:**
@@ -35,7 +37,7 @@ _TAPI team will at most agree recommendations, with final agreement postponed._
 
 **Next Call, June 18**
 
-_Andrea not available, postpone to June 25?_
+_Andrea not available, Nigel to lead or postpone to June 25_
 
 - General update
   + Update on Linux Foundation
@@ -63,16 +65,21 @@ General update
 https://til.simonwillison.net/github/migrate-github-wiki
 
 1) New TAPI wiki pages
-  + Andrea shows the progresses regarding
-    - TAPI wiki (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki), which includes the links to all TAPI meeting minutes
-    - TAPI discussions (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions)
-      + Going forward, we will elaborate a lifecycle state of the discussions
-    - ONMI home page (https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home)
-      + Andrea will add the link to
-        - TR-548
-        - Contributions
-        - ONMI Zoom for TAPI and IISOMI
-	
+  + Andrea shows two new TAPI repositories:
+    - [TAPI-Documentation](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation)
+      + to safely store all the TAPI documentation (RIAs, etc.), to leave in the [TAPI](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI) only the code (UML, YANG, OAS modules)
+      + Note that a TAPI-documentation release has been created per each relevant TAPI SDK release:
+        - [TAPI-documentation Release 2.1.3](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.1.3)
+        - [TAPI-documentation Release 2.4.0](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.4.0)
+        - [TAPI-documentation Release 2.4.1](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.4.1)
+        - [TAPI-documentation Release 2.5.0](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation/releases/tag/v2.5.0)
+    - [TAPI-Activities](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities)
+      + to safely store all the TAPI documentation not candidate for a TAPI delivery:
+        - Contributions for discussions, plans, backup of TAPI wiki
+  + Regarding meeting minutes and dicussions, Andrea has centralized both in the [TAPI wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki)
+    - Because the Github wiki is easily clonable, while Github discussions not
+
+
 2) Move to LF
    + TAPI calls: agreed to replace the _ONF Zoom link_ with the new _LF/ONMI Zoom link_
    + TAPI TR-547/548: Nigel will organize a call with Michelle Roth to evaluate where to publish and made more visible RIAs in LF/OMNI pages
